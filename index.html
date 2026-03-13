@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveSense | Premium Mileage Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    <main class="container">
+        <header class="header">
+            <h1 class="title">Drive<span>Sense</span></h1>
+            <p class="subtitle">Precision Mileage & Cost Analytics</p>
+        </header>
+
+        <section class="calculator-card">
+            <div class="input-grid">
+                <div class="input-group">
+                    <label for="initialOdometer">Initial Reading (km)</label>
+                    <input type="number" id="initialOdometer" placeholder="0.0" step="0.1">
+                </div>
+                <div class="input-group">
+                    <label for="finalOdometer">Final Reading (km)</label>
+                    <input type="number" id="finalOdometer" placeholder="0.0" step="0.1">
+                </div>
+                <div class="input-group">
+                    <label for="fuelFilled">Fuel Filled (Liters)</label>
+                    <input type="number" id="fuelFilled" placeholder="0.0" step="0.01">
+                </div>
+                <div class="input-group">
+                    <label for="fuelPrice">Fuel Price (per Liter)</label>
+                    <input type="number" id="fuelPrice" placeholder="0.00" step="0.01">
+                </div>
+                <div class="input-group full-width">
+                    <label for="currentFuel">Remaining Fuel Level (Liters)</label>
+                    <input type="number" id="currentFuel" placeholder="0.0" step="0.1">
+                </div>
+            </div>
+
+            <div class="action-bar">
+                <button id="calculateBtn" class="primary-btn">Calculate Metrics</button>
+                <button id="resetBtn" class="secondary-btn">Reset</button>
+            </div>
+        </section>
+
+        <section class="results-grid" id="resultsSection">
+            <div class="result-card" data-label="Mileage">
+                <div class="result-value"><span id="mileageVal">0.00</span> <small>km/L</small></div>
+                <div class="result-title">Mileage</div>
+            </div>
+            <div class="result-card" data-label="Cost per KM">
+                <div class="result-value"><span id="costPerKmVal">0.00</span> <small>₹/km</small></div>
+                <div class="result-title">Cost per KM</div>
+            </div>
+            <div class="result-card" data-label="Total Distance">
+                <div class="result-value"><span id="distanceVal">0.0</span> <small>km</small></div>
+                <div class="result-title">Distance Travelled</div>
+            </div>
+            <div class="result-card highlight" data-label="Predicted Range">
+                <div class="result-value"><span id="rangeVal">0.0</span> <small>km</small></div>
+                <div class="result-title">Estimated Range Left</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
